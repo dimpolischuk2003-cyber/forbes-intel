@@ -1,0 +1,3 @@
+export type Product = { id:string; slug:string; name:string; url:string; kind:"subscription"|"magazine"|"event" };
+export type Competitor = { id:string; name:string; domain:string; market:string; tier:"core"|"reference"; subscriptionUrl?:string };
+export type Creative = { id:string; competitorId:string; productSlug:string; format:"video"|"static"|"carousel"; title:string; hook:string; angle:string; offer:string; cta:string; activeDays:number; variants:number; formatsUsed:number; recurring:boolean; landingStable:boolean; startedAt:string; status:"new"|"testing"|"stable"|"likely_winner"; score:number; mediaUrl?:string };
