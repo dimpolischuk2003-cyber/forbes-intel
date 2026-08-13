@@ -1,1 +1,0 @@
-export async function GET(){return Response.json({ok:true,service:"forbes-intel",mode:process.env.NEXT_PUBLIC_SUPABASE_URL?"supabase":"mock"})}
