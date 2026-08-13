@@ -1,0 +1,1 @@
+export default function Page(){return <><h1 className="title">Settings</h1><div className="card">Provider configuration will live here.</div></>}
